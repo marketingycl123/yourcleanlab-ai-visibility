@@ -1,0 +1,260 @@
+{
+  "brand": {
+    "name": "CleanLab",
+    "domain": "yourcleanlab.com",
+    "aliases": [
+      "CleanLab",
+      "Clean Lab",
+      "yourcleanlab"
+    ]
+  },
+  "competitors": [
+    {
+      "name": "Laundryheap",
+      "domain": "laundryheap.com",
+      "type": "direct"
+    },
+    {
+      "name": "Love2Laundry",
+      "domain": "love2laundry.nl",
+      "type": "direct"
+    },
+    {
+      "name": "eazyy",
+      "domain": "eazyy.app",
+      "type": "direct"
+    },
+    {
+      "name": "Wash Marwa",
+      "domain": "laundryamsterdam.com",
+      "type": "direct"
+    },
+    {
+      "name": "Laundry Kings",
+      "domain": "laundrykings.nl",
+      "type": "direct"
+    },
+    {
+      "name": "Ultra Laundry",
+      "domain": "ultralaundry.nl",
+      "type": "direct"
+    },
+    {
+      "name": "Stomerij Pamba",
+      "domain": "stomerij-pamba.nl",
+      "type": "indirect",
+      "aliases": [
+        "Pamba"
+      ]
+    }
+  ],
+  "language_code": "en",
+  "country_iso": "NL",
+  "platforms": {
+    "ai_overview": {
+      "enabled": true,
+      "mode": "standard",
+      "repeats": 1,
+      "location_name": "Amsterdam,North Holland,Netherlands",
+      "device": "mobile"
+    },
+    "ai_mode": {
+      "enabled": true,
+      "mode": "standard",
+      "repeats": 1,
+      "location_name": "Amsterdam,North Holland,Netherlands",
+      "device": "mobile"
+    },
+    "chatgpt": {
+      "enabled": true,
+      "mode": "standard",
+      "repeats": 3,
+      "location_name": "Netherlands"
+    },
+    "gemini": {
+      "enabled": true,
+      "mode": "standard",
+      "repeats": 3,
+      "location_name": "Netherlands"
+    },
+    "perplexity": {
+      "enabled": true,
+      "mode": "live",
+      "repeats": 2,
+      "model_name": "sonar",
+      "max_output_tokens": 600,
+      "est_llm_charge_per_call": 0.006
+    },
+    "claude": {
+      "enabled": false,
+      "mode": "live",
+      "repeats": 2,
+      "model_name": "claude-sonnet-4-5",
+      "max_output_tokens": 600,
+      "est_llm_charge_per_call": 0.006,
+      "note": "OFF by default. Verify model_name with: py run_tracker.py --list-models --model-platform claude"
+    }
+  },
+  "prompts": [
+    {
+      "id": "p01",
+      "group": "Generic",
+      "text": "best laundry service in Amsterdam"
+    },
+    {
+      "id": "p02",
+      "group": "Generic",
+      "text": "laundry service Amsterdam"
+    },
+    {
+      "id": "p03",
+      "group": "Generic",
+      "text": "laundry pickup and delivery Amsterdam"
+    },
+    {
+      "id": "p04",
+      "group": "Generic",
+      "text": "wash and fold service Amsterdam"
+    },
+    {
+      "id": "p05",
+      "group": "Generic",
+      "text": "laundry near me Amsterdam"
+    },
+    {
+      "id": "p06",
+      "group": "Generic",
+      "text": "affordable laundry service Amsterdam"
+    },
+    {
+      "id": "p07",
+      "group": "Service",
+      "text": "ironing service Amsterdam"
+    },
+    {
+      "id": "p08",
+      "group": "Service",
+      "text": "laundry subscription Amsterdam"
+    },
+    {
+      "id": "p09",
+      "group": "Service",
+      "text": "same day laundry Amsterdam"
+    },
+    {
+      "id": "p10",
+      "group": "Service",
+      "text": "laundry service for expats in Amsterdam"
+    },
+    {
+      "id": "p11",
+      "group": "Service",
+      "text": "laundry service for Airbnb hosts Amsterdam"
+    },
+    {
+      "id": "p12",
+      "group": "Service",
+      "text": "eco friendly laundry service Amsterdam"
+    },
+    {
+      "id": "p13",
+      "group": "Neighbourhood",
+      "text": "laundry service Jordaan Amsterdam"
+    },
+    {
+      "id": "p14",
+      "group": "Neighbourhood",
+      "text": "laundry service De Pijp Amsterdam"
+    },
+    {
+      "id": "p15",
+      "group": "Neighbourhood",
+      "text": "laundry service Amsterdam Oost"
+    },
+    {
+      "id": "p16",
+      "group": "Neighbourhood",
+      "text": "laundry service Amsterdam West"
+    },
+    {
+      "id": "p17",
+      "group": "Neighbourhood",
+      "text": "laundry service Amsterdam Zuid"
+    },
+    {
+      "id": "p18",
+      "group": "Neighbourhood",
+      "text": "laundry service Amsterdam Centrum"
+    },
+    {
+      "id": "p19",
+      "group": "Question",
+      "text": "where can I get laundry done in Amsterdam without a washing machine"
+    },
+    {
+      "id": "p20",
+      "group": "Question",
+      "text": "how much does wash and fold cost in Amsterdam"
+    },
+    {
+      "id": "p21",
+      "group": "Question",
+      "text": "who picks up laundry from home in Amsterdam"
+    },
+    {
+      "id": "p22",
+      "group": "Question",
+      "text": "best laundry service for busy professionals in Amsterdam"
+    },
+    {
+      "id": "p23",
+      "group": "Question",
+      "text": "laundry delivery app Amsterdam"
+    },
+    {
+      "id": "p24",
+      "group": "Question",
+      "text": "laundry service Amsterdam prices"
+    },
+    {
+      "id": "p25",
+      "group": "Question",
+      "text": "is there a laundry subscription in Amsterdam"
+    }
+  ],
+  "market": {
+    "_note": "Only runs with --market. Shows what real users ask AI tools (demand) and who AI tools cite in your category. Separate from the prompt tracker.",
+    "ai_keyword_volume": {
+      "enabled": true,
+      "location_name": "Netherlands",
+      "language_code": "nl",
+      "include_prompts": true,
+      "extra_keywords": [
+        "laundry service amsterdam",
+        "laundry pickup amsterdam",
+        "laundry delivery amsterdam",
+        "wash and fold amsterdam",
+        "wasservice amsterdam",
+        "wasservice aan huis amsterdam",
+        "laundry subscription amsterdam",
+        "ophaal wasservice amsterdam"
+      ]
+    },
+    "llm_mentions": {
+      "enabled": true,
+      "platforms": [
+        "chat_gpt",
+        "google"
+      ],
+      "location_name": "Netherlands",
+      "language_code": "nl",
+      "category_keywords": [
+        "laundry service amsterdam",
+        "wasservice amsterdam",
+        "laundry pickup delivery amsterdam"
+      ],
+      "gap_rows": 30,
+      "top_rows": 10
+    }
+  }
+}
